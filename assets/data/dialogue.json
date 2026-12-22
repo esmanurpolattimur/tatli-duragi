@@ -1,0 +1,988 @@
+{
+ "customers": {
+  "nehir": {
+   "intro": {
+    "tr": "Merhaba! Ben Nehir, karşıdaki tramvay müzesinde rehberim. Eski bir tramvayda pastane mi? Hemen anlat… yok, önce bir tatlı!",
+    "en": "Hi! I'm Nehir, I guide tours at the tram museum across the way. A bakery in an old tram? Tell me everything… no, dessert first!"
+   },
+   "order": {
+    "menu": [
+     {
+      "tr": "Menüden bir tane, çabuk çabuk, turum on dakikaya başlıyor!",
+      "en": "One from the menu, quick quick, my tour starts in ten minutes!"
+     },
+     {
+      "tr": "Menünde gördüğüm şu var ya, ondan!",
+      "en": "That one I saw on your menu, that one!"
+     },
+     {
+      "tr": "Ziyaretçilere hep menünü anlatıyorum, bugün ben de tadayım.",
+      "en": "I keep telling visitors about your menu; today I'm tasting it myself."
+     },
+     {
+      "tr": "Tahtadakini istiyorum, hangisi olduğunu biliyorum!",
+      "en": "The one on the board, I know exactly which!"
+     }
+    ],
+    "exact": [
+     {
+      "tr": "Kafamda bir tatlı var, dinle, tam şöyle:",
+      "en": "I've got a dessert in my head, listen, exactly like this:"
+     },
+     {
+      "tr": "Bir ziyaretçi anlattı, aynısını istiyorum:",
+      "en": "A visitor described one to me; I want the same:"
+     },
+     {
+      "tr": "Not aldım, okuyorum, sakın bir şey atlama:",
+      "en": "I took notes, reading them out, don't skip anything:"
+     },
+     {
+      "tr": "Bunu bir kartpostalda gördüm, birebir yapabilir misin?",
+      "en": "I saw this on a postcard. Can you make it exactly?"
+     }
+    ],
+    "creative": [
+     {
+      "tr": "Beni şaşırt! Ama bir şartım var:",
+      "en": "Surprise me! One condition though:"
+     },
+     {
+      "tr": "Ne olacağını bilmek istemiyorum, yalnızca şunu bil:",
+      "en": "I don't want to know what it'll be, just know this:"
+     },
+     {
+      "tr": "Yeni bir şey dene, çok merak ediyorum:",
+      "en": "Try something new, I'm so curious:"
+     },
+     {
+      "tr": "Sürpriz olsun ama turistlere anlatabileceğim bir şey olsun:",
+      "en": "Make it a surprise, but one I can tell tourists about:"
+     }
+    ]
+   },
+   "result": {
+    "perfect": [
+     {
+      "tr": "Vay! Bunu turun bir durağı yapacağım!",
+      "en": "Wow! I'm making this a stop on my tour!"
+     },
+     {
+      "tr": "Tam istediğim gibi, hem de bu hızda!",
+      "en": "Exactly what I wanted, and so fast!"
+     },
+     {
+      "tr": "Bunu görünce ziyaretçiler sıraya girer, eminim.",
+      "en": "Visitors will line up for this, I'm sure."
+     }
+    ],
+    "good": [
+     {
+      "tr": "Çok güzel! Bir şey eksik gibi ama yine de güzel.",
+      "en": "Lovely! Something's missing, but still lovely."
+     },
+     {
+      "tr": "Beğendim, gerçekten. Koşarken yiyeceğim.",
+      "en": "I like it, really. I'll eat it on the run."
+     },
+     {
+      "tr": "Neredeyse! Yarın yine gelirim.",
+      "en": "Almost! I'll be back tomorrow."
+     }
+    ],
+    "ok": [
+     {
+      "tr": "Hmm, idare eder. Tur arasında yerim.",
+      "en": "Hmm, it'll do. I'll eat it between tours."
+     },
+     {
+      "tr": "Benim anlattığım bu muydu? Pek emin değilim.",
+      "en": "Was this what I described? Not so sure."
+     },
+     {
+      "tr": "Fena değil ama aklımdaki biraz farklıydı.",
+      "en": "Not bad, but the one in my head was a bit different."
+     }
+    ],
+    "spoiled": [
+     {
+      "tr": "Ah… Bu bambaşka olmuş.",
+      "en": "Oh… This turned out completely different."
+     },
+     {
+      "tr": "Bunu ziyaretçilere göstermesem iyi olur.",
+      "en": "Better not show this one to the visitors."
+     },
+     {
+      "tr": "Sanırım ikimiz de acele ettik.",
+      "en": "I think we both rushed."
+     }
+    ]
+   },
+   "scenes": {
+    "info": {
+     "tr": "Biliyor musun, bu tramvay müzemizin eski arabalarından biri. Kapısındaki numara hâlâ duruyor: 17. Turlarda seni anlatırken hep onu gösteriyorum.",
+     "en": "Did you know this tram was one of our museum's old cars? The number is still on its door: 17. I always point it out when I talk about you on tours."
+    },
+    "taste": {
+     "tr": "Sana bir sır: orman meyvelerine bayılırım. Yaban mersini, çilek, ne olursa! Ama nane… Nane bana diş macunu gibi geliyor.",
+     "en": "A secret: I adore berries. Blueberries, strawberries, anything! But mint… mint tastes like toothpaste to me."
+    },
+    "gift": {
+     "tr": "Al, bu senin. Müzenin hediyelik dükkânında kalan son hatıra biletini sakladım. Artık bu durağın resmî yolcususun!",
+     "en": "Here, this is yours. I saved the last souvenir ticket from the museum shop. You're now an official passenger of this stop!"
+    },
+    "story": {
+     "tr": "Çocukken bu tramvaya dedemle binerdik. Her durakta bana bir hikâye anlatırdı; rehber olmamın sebebi o. Şimdi bu durağın hikâyesini ben anlatıyorum: tatlı kokan bir tramvay.",
+     "en": "As a kid I rode this tram with my grandfather. At every stop he told me a story; he's why I became a guide. Now I tell this stop's story: a tram that smells of sweets."
+    },
+    "recipe": {
+     "tr": "Turumun son durağı hep burası artık. Sana bir tarif getirdim, adını ziyaretçilerim koydu: Müze Durağı. Menüne ekledim, olur mu?",
+     "en": "My tour always ends here now. I brought you a recipe; my visitors named it Museum Stop. I've added it to your menu, all right?"
+    }
+   },
+   "info": [
+    {
+     "tr": "Her sabah işe giderken tramvay raylarını sayar.",
+     "en": "Every morning she counts the tram rails on her way to work."
+    },
+    {
+     "tr": "Müzede en sevdiği eşya 1928'den kalma bir bilet zımbası.",
+     "en": "Her favourite museum piece is a ticket punch from 1928."
+    },
+    {
+     "tr": "Turlarını üç dilde anlatıyor, dördüncüsünü öğreniyor.",
+     "en": "She gives tours in three languages and is learning a fourth."
+    }
+   ],
+   "giftName": {
+    "tr": "Hatıra tramvay bileti",
+    "en": "Souvenir tram ticket"
+   },
+   "giftDescription": {
+    "tr": "Nehir'in müze dükkânından sakladığı son bilet. Üzerinde '17' yazıyor.",
+    "en": "The last ticket Nehir saved from the museum shop. It says '17'."
+   }
+  },
+  "tuna": {
+   "intro": {
+    "tr": "…Tuna. Gece fırındaydım. Uyumadan önce bir tatlı lazım.",
+    "en": "…Tuna. Night shift at the bakery. Need something sweet before sleep."
+   },
+   "order": {
+    "menu": [
+     {
+      "tr": "Menüden. Düşünecek hâlim yok.",
+      "en": "From the menu. Too tired to think."
+     },
+     {
+      "tr": "Her zamankinden. Menüdeki.",
+      "en": "The usual. Off the menu."
+     },
+     {
+      "tr": "Şunu. Menüdeki. Lütfen.",
+      "en": "That one. On the menu. Please."
+     },
+     {
+      "tr": "Menü. Bir tane. Esniyorum, kusura bakma.",
+      "en": "Menu. One. Sorry, I'm yawning."
+     }
+    ],
+    "exact": [
+     {
+      "tr": "Tam böyle olsun. Gözüm kapanmadan söyleyeyim:",
+      "en": "Just like this. Let me say it before I nod off:"
+     },
+     {
+      "tr": "Fırında aklıma geldi. Şöyle:",
+      "en": "Thought of it at the oven. Like this:"
+     },
+     {
+      "tr": "Kısa keseyim. Bu:",
+      "en": "I'll keep it short. This:"
+     },
+     {
+      "tr": "Aynısı. Harfi harfine:",
+      "en": "The same. To the letter:"
+     }
+    ],
+    "creative": [
+     {
+      "tr": "Sen seç. Bir şartla:",
+      "en": "You pick. One rule:"
+     },
+     {
+      "tr": "Uyandır beni. Ama:",
+      "en": "Wake me up. But:"
+     },
+     {
+      "tr": "Ne istersen. Yalnız:",
+      "en": "Whatever you like. Just:"
+     },
+     {
+      "tr": "Şaşırt. Çok değil ama:",
+      "en": "Surprise me. Not too much, though:"
+     }
+    ]
+   },
+   "result": {
+    "perfect": [
+     {
+      "tr": "…Bu çok iyi. Gerçekten.",
+      "en": "…This is really good. Really."
+     },
+     {
+      "tr": "Uykum kaçtı. İyi anlamda.",
+      "en": "That woke me up. In a good way."
+     },
+     {
+      "tr": "Fırıncı olarak söylüyorum: kusursuz.",
+      "en": "Speaking as a baker: flawless."
+     }
+    ],
+    "good": [
+     {
+      "tr": "Güzel. Teşekkürler.",
+      "en": "Nice. Thanks."
+     },
+     {
+      "tr": "İyi olmuş. Yatmadan yerim.",
+      "en": "Good. I'll eat it before bed."
+     },
+     {
+      "tr": "Fena değil. Hiç değil.",
+      "en": "Not bad. Not bad at all."
+     }
+    ],
+    "ok": [
+     {
+      "tr": "Hı. Olur.",
+      "en": "Hm. It'll do."
+     },
+     {
+      "tr": "Yenir.",
+      "en": "Edible."
+     },
+     {
+      "tr": "Bugünlük böyle olsun.",
+      "en": "Fine, for today."
+     }
+    ],
+    "spoiled": [
+     {
+      "tr": "…Bu değildi.",
+      "en": "…Not this."
+     },
+     {
+      "tr": "Galiba ikimiz de uykuluyuz.",
+      "en": "Guess we're both sleepy."
+     },
+     {
+      "tr": "Neyse. Yarın.",
+      "en": "Never mind. Tomorrow."
+     }
+    ]
+   },
+   "scenes": {
+    "info": {
+     "tr": "Biz fırıncılar gece çalışırız. Herkes uyurken ekmek kabarır. Sen gündüz, ben gece. İyi takas.",
+     "en": "We bakers work nights. Bread rises while everyone sleeps. You by day, me by night. Fair trade."
+    },
+    "taste": {
+     "tr": "Çikolata. Tek kelime. Bitter olsun. Şekerleme, jelibon falan… Düşününce bile dişim ağrıyor.",
+     "en": "Chocolate. One word. Dark. Candy, gummies… my teeth ache just thinking about them."
+    },
+    "gift": {
+     "tr": "Al. Fırının ilk ekşi mayasından. Annem başlatmıştı. Sende de yaşasın.",
+     "en": "Here. Starter from our bakery's first sourdough. My mum began it. Let it live with you too."
+    },
+    "story": {
+     "tr": "Bir zamanlar kendi pastanemi açacaktım. Olmadı, gece vardiyasına girdim. Ama burayı görünce… Galiba hayalimi sen yaşıyorsun. İyi yaşa.",
+     "en": "I was going to open my own pastry shop once. Didn't happen; I took the night shift. But seeing this place… I think you're living my dream. Live it well."
+    },
+    "recipe": {
+     "tr": "Bunu gece üçte buldum. Kimseye vermedim. Sana veriyorum. Adı Gece Vardiyası. Menüne koydum.",
+     "en": "Came up with this at 3 a.m. Never gave it to anyone. Giving it to you. It's called Night Shift. It's on your menu now."
+    }
+   },
+   "info": [
+    {
+     "tr": "Uyumadan önce mutlaka bir tatlı yer, sonra deliksiz uyur.",
+     "en": "Always eats a dessert before sleeping, then sleeps like a log."
+    },
+    {
+     "tr": "Fırının en eski fırıncısı, ama hâlâ en sessizi.",
+     "en": "The bakery's longest-serving baker, and still the quietest."
+    },
+    {
+     "tr": "Hamuru elle yoğurur, makineye güvenmez.",
+     "en": "Kneads dough by hand; doesn't trust machines."
+    }
+   ],
+   "giftName": {
+    "tr": "Ekşi maya kavanozu",
+    "en": "Jar of sourdough starter"
+   },
+   "giftDescription": {
+    "tr": "Tuna'nın annesinin başlattığı maya. Her hafta beslenmesi gerekiyor.",
+    "en": "The starter Tuna's mum began. It needs feeding every week."
+   }
+  },
+  "safiye": {
+   "intro": {
+    "tr": "İyi günler evladım. Ben Safiye, kırk yıl terzilik yaptım. Düzgün dikişi hemen tanırım; bakalım tatlıların nasıl.",
+    "en": "Good day, dear. I'm Safiye; I was a tailor for forty years. I know a neat seam when I see one, so let's see your desserts."
+   },
+   "order": {
+    "menu": [
+     {
+      "tr": "Menüdeki şu güzel tatlıdan rica edebilir miyim?",
+      "en": "Might I have that lovely one from your menu?"
+     },
+     {
+      "tr": "Menünüz pek zarif. Şundan bir tane, lütfen.",
+      "en": "Your menu is so elegant. One of these, please."
+     },
+     {
+      "tr": "Geçen sefer menüden aldığımı yine alayım, ölçüsü tamdı.",
+      "en": "I'll have the menu one again; last time it was cut just right."
+     },
+     {
+      "tr": "Menüden, evladım. Acele etme, düzgün olsun.",
+      "en": "From the menu, dear. No rush, make it neat."
+     }
+    ],
+    "exact": [
+     {
+      "tr": "Tarifi ölçüsüyle vereyim, lütfen aynen uygulayın:",
+      "en": "Let me give you the pattern with its measurements; please follow it exactly:"
+     },
+     {
+      "tr": "Ben ayrıntıya düşkünümdür. Şöyle olsun:",
+      "en": "I'm particular about details. Like this, please:"
+     },
+     {
+      "tr": "Tatlıyı da elbise gibi düşünürüm. Kalıbı şu:",
+      "en": "I think of a dessert like a dress. Here's the pattern:"
+     },
+     {
+      "tr": "Lütfen not alın, hiçbir şey eksik olmasın:",
+      "en": "Please take note, let nothing be missing:"
+     }
+    ],
+    "creative": [
+     {
+      "tr": "Sizin zevkinize güveniyorum. Yalnız şuna dikkat:",
+      "en": "I trust your taste. Only mind this:"
+     },
+     {
+      "tr": "Bir sürpriz olsun, ama ölçülü bir sürpriz:",
+      "en": "A surprise, but a tasteful one:"
+     },
+     {
+      "tr": "Kendi kalıbınızı çıkarın bakalım. Şartım şu:",
+      "en": "Cut your own pattern this time. My condition:"
+     },
+     {
+      "tr": "Gönlünüzden ne geçerse. Ancak:",
+      "en": "Whatever your heart says. However:"
+     }
+    ]
+   },
+   "result": {
+    "perfect": [
+     {
+      "tr": "Dikiş yeri bile belli değil. Kusursuz, evladım.",
+      "en": "Not a single seam showing. Flawless, dear."
+     },
+     {
+      "tr": "Ellerinize sağlık, tam ölçüsünde.",
+      "en": "Bless your hands, measured to perfection."
+     },
+     {
+      "tr": "Kırk yılda böyle temiz iş az gördüm.",
+      "en": "In forty years I've seen little work this clean."
+     }
+    ],
+    "good": [
+     {
+      "tr": "Çok güzel olmuş, teşekkür ederim.",
+      "en": "It's very lovely, thank you."
+     },
+     {
+      "tr": "Küçük bir pürüz var ama gönlüm hoş.",
+      "en": "A tiny flaw, but I'm pleased."
+     },
+     {
+      "tr": "İyi iş. Bir dahakine biraz daha özen.",
+      "en": "Good work. A touch more care next time."
+     }
+    ],
+    "ok": [
+     {
+      "tr": "Hmm, biraz bol dikilmiş gibi.",
+      "en": "Hmm, cut a little loose, I'd say."
+     },
+     {
+      "tr": "Yenir, ama ölçü kaçmış.",
+      "en": "Edible, but the measurements slipped."
+     },
+     {
+      "tr": "Fena değil evladım, ama ben söküp yeniden dikerdim.",
+      "en": "Not bad, dear, but I'd unpick it and start over."
+     }
+    ],
+    "spoiled": [
+     {
+      "tr": "Aman, bu başka birinin siparişi olmalı.",
+      "en": "Oh dear, this must be someone else's order."
+     },
+     {
+      "tr": "Terzilikte buna 'yanlış kumaş' deriz.",
+      "en": "In tailoring we'd call this 'the wrong fabric'."
+     },
+     {
+      "tr": "Üzülme, herkesin iğnesi bazen kırılır.",
+      "en": "Don't fret, everyone's needle breaks sometimes."
+     }
+    ]
+   },
+   "scenes": {
+    "info": {
+     "tr": "Biliyor musun, bu sokakta gelinliğini diktiğim gelinlerin torunları şimdi senden tatlı alıyor. Mahalle böyle örülür.",
+     "en": "You know, the grandchildren of brides whose gowns I sewed on this street now buy sweets from you. That's how a neighbourhood is woven."
+    },
+    "taste": {
+     "tr": "Ben sade vanilyayı severim. Beyaz bir gömlek gibi, her şeye yakışır. Limonlu, portakallı şeyler ise midemi ekşitiyor, kusura bakma.",
+     "en": "I love plain vanilla. Like a white shirt, it goes with everything. Lemony, orangey things upset my stomach, I'm afraid."
+    },
+    "gift": {
+     "tr": "Sana bir şey diktim: tezgâhın için bir önlük. Cebi tam bir tatlı kaşığı alacak ölçüde.",
+     "en": "I sewed you something: an apron for the counter. The pocket fits a dessert spoon exactly."
+    },
+    "story": {
+     "tr": "Gençken kendi dükkânımı açtığımda bana da kimse inanmamıştı. İlk müşterim gelinlik için gelmişti, yağmurdan sırılsıklam. Sen ilk müşterini hatırlıyor musun? Onları unutma.",
+     "en": "When I opened my own shop as a young woman, nobody believed in me either. My first customer came for a wedding dress, soaked from the rain. Do you remember your first customer? Never forget them."
+    },
+    "recipe": {
+     "tr": "Annemin bayram tatlısını senin tezgâhına uyarladım, düğmesi bile var: Terzi Düğmesi. Menüne ekledim, yaşatırsan sevinirim.",
+     "en": "I adapted my mother's holiday dessert for your counter; it even has a button: Tailor's Button. I've added it to your menu; I'd be glad if it lived on."
+    }
+   },
+   "info": [
+    {
+     "tr": "Hâlâ her sabah bir dikiş atar, 'el unutmasın' diye.",
+     "en": "Still sews a stitch every morning 'so the hands don't forget'."
+    },
+    {
+     "tr": "Mahallenin yarısının düğün fotoğrafında onun diktiği bir şey var.",
+     "en": "Half the neighbourhood's wedding photos show something she sewed."
+    },
+    {
+     "tr": "Çay saatini asla kaçırmaz: tam dörtte.",
+     "en": "Never misses tea time: four o'clock sharp."
+    }
+   ],
+   "giftName": {
+    "tr": "Terzi önlüğü",
+    "en": "Tailor's apron"
+   },
+   "giftDescription": {
+    "tr": "Safiye Hanım'ın elle diktiği önlük. Cebi tam bir tatlı kaşığı genişliğinde.",
+    "en": "An apron Safiye sewed by hand. The pocket is exactly one dessert spoon wide."
+   }
+  },
+  "aras": {
+   "intro": {
+    "tr": "Selam selam! Aras ben, köşede gitar çalan. Şarkıma tatlı bir nakarat lazım; sende var mı?",
+    "en": "Hey hey! I'm Aras, the guy playing guitar on the corner. My song needs a sweet chorus; got one?"
+   },
+   "order": {
+    "menu": [
+     {
+      "tr": "Menüden bir parça çal bakalım, ben dinlerim!",
+      "en": "Play me a hit from the menu, I'm listening!"
+     },
+     {
+      "tr": "Menüdeki şu klasik, tekrar tekrar!",
+      "en": "That classic on the menu, encore!"
+     },
+     {
+      "tr": "Menüden bir tane; şapkadaki bozukluklarla ödeyeceğim. Şaka şaka!",
+      "en": "One from the menu; I'll pay in busking coins. Kidding!"
+     },
+     {
+      "tr": "En sevdiğim albüm senin menün. Şu parçayı ver!",
+      "en": "Your menu's my favourite album. Give me this track!"
+     }
+    ],
+    "exact": [
+     {
+      "tr": "Notaları yazdım, aynen çal:",
+      "en": "I wrote the sheet music; play it note for note:"
+     },
+     {
+      "tr": "Kafamda bir melodi var, tatlı hâli şu:",
+      "en": "Got a tune in my head; its dessert version is this:"
+     },
+     {
+      "tr": "Sahne kıyafeti gibi olsun, şöyle:",
+      "en": "Make it like a stage outfit, like this:"
+     },
+     {
+      "tr": "Tam bu, ne bir nota eksik ne fazla:",
+      "en": "Exactly this, not one note more or less:"
+     }
+    ],
+    "creative": [
+     {
+      "tr": "Doğaçlama zamanı! Tek kuralım:",
+      "en": "Improv time! My only rule:"
+     },
+     {
+      "tr": "Sürpriz bir şarkı istiyorum. Ama:",
+      "en": "I want a surprise song. But:"
+     },
+     {
+      "tr": "Caz gibi olsun, serbest. Yalnız:",
+      "en": "Make it like jazz, free. Except:"
+     },
+     {
+      "tr": "Sahne senin! Yalnız şunu unutma:",
+      "en": "The stage is yours! Just don't forget:"
+     }
+    ]
+   },
+   "result": {
+    "perfect": [
+     {
+      "tr": "Bravo! Ayakta alkışlıyorum!",
+      "en": "Bravo! Standing ovation!"
+     },
+     {
+      "tr": "Bu tatlıya şarkı yazacağım, sözüm söz!",
+      "en": "I'm writing a song about this one, promise!"
+     },
+     {
+      "tr": "Tam notasında! Bis!",
+      "en": "Right on the note! Encore!"
+     }
+    ],
+    "good": [
+     {
+      "tr": "Güzel ritim; bir iki nota kaçmış ama olsun.",
+      "en": "Nice rhythm; missed a note or two, still fine."
+     },
+     {
+      "tr": "Hoş! Bugünkü konserin şerefine.",
+      "en": "Sweet! In honour of today's show."
+     },
+     {
+      "tr": "İyi parça, listeye girer.",
+      "en": "Good track, it makes the playlist."
+     }
+    ],
+    "ok": [
+     {
+      "tr": "Hmm, biraz akortsuz.",
+      "en": "Hmm, a little out of tune."
+     },
+     {
+      "tr": "Prova gibi olmuş, konser değil.",
+      "en": "Feels like rehearsal, not the concert."
+     },
+     {
+      "tr": "Dinlenir, ama hit olmaz.",
+      "en": "Listenable, but not a hit."
+     }
+    ],
+    "spoiled": [
+     {
+      "tr": "Eyvah, yanlış şarkıyı çaldık!",
+      "en": "Uh-oh, we played the wrong song!"
+     },
+     {
+      "tr": "Bu tatlı falso verdi dostum.",
+      "en": "That dessert hit a sour note, friend."
+     },
+     {
+      "tr": "Olsun, en iyi müzisyenler de tel koparır.",
+      "en": "No worries, even the best musicians snap a string."
+     }
+    ]
+   },
+   "scenes": {
+    "info": {
+     "tr": "Tramvayına bakan köşede çalıyorum, biliyorsun. Tatlı kokusu gelince şarkılarım hep majöre dönüyor!",
+     "en": "I play on the corner facing your tram, you know. When the sweet smell drifts over, my songs all turn major!"
+    },
+    "taste": {
+     "tr": "İtiraf: limon, portakal, ne kadar ekşi o kadar iyi! Ama fındık fıstık olmasın; dişime takılıyor, gitarım küsüyor.",
+     "en": "Confession: lemon, orange, the zingier the better! But no nuts; they get stuck in my teeth and my guitar sulks."
+    },
+    "gift": {
+     "tr": "Al bakalım, kendi kaydettiğim kaset. A yüzünde 'Durak Şarkısı' var. Senin için yazdım!",
+     "en": "Here you go, a tape I recorded myself. Side A has 'The Stop Song'. I wrote it for you!"
+    },
+    "story": {
+     "tr": "İlk kez sahneye çıktığımda ellerim titriyordu ve tek kişi dinliyordu: elinde dondurma olan bir çocuk. Sonuna kadar kaldı. O gün bir dinleyicinin bile yettiğini anladım. Senin tezgâhın da benim için öyle.",
+     "en": "The first time I performed, my hands shook and only one person listened: a kid holding an ice cream. Stayed till the end. That day I learned one listener is enough. Your counter's like that for me."
+    },
+    "recipe": {
+     "tr": "Şarkının tatlı versiyonunu yaptım: Portakal Ezgisi. Menüne koydum; artık her sipariş bir konser!",
+     "en": "I made the dessert version of my song: Orange Melody. I put it on your menu; now every order's a concert!"
+    }
+   },
+   "info": [
+    {
+     "tr": "Gitarının adı 'Mandalina'.",
+     "en": "His guitar is named 'Tangerine'."
+    },
+    {
+     "tr": "Şapkasına atılan her bozukluğu bir kavanozda biriktiriyor: turne otobüsü için.",
+     "en": "Saves every coin from his hat in a jar, for a tour bus."
+    },
+    {
+     "tr": "Yağmurda bile çalar; şemsiyeyi gitarın üstüne tutar.",
+     "en": "Plays even in the rain, holding the umbrella over the guitar."
+    }
+   ],
+   "giftName": {
+    "tr": "Durak Şarkısı kaseti",
+    "en": "'The Stop Song' tape"
+   },
+   "giftDescription": {
+    "tr": "Aras'ın kendi kaydı. A yüzünde bu dükkân için yazdığı şarkı var.",
+    "en": "Aras's own recording. Side A is the song he wrote for this shop."
+   }
+  },
+  "defne": {
+   "intro": {
+    "tr": "Merhaba. Ben Defne, botanik okuyorum. Bitkileri incelediğim gibi tatlıları da dikkatle tadarım. Tanıştığımıza memnun oldum.",
+    "en": "Hello. I'm Defne; I study botany. I taste desserts as carefully as I study plants. Nice to meet you."
+   },
+   "order": {
+    "menu": [
+     {
+      "tr": "Menüden bir tane alabilir miyim? Acelem yok.",
+      "en": "May I have one from the menu? I'm in no hurry."
+     },
+     {
+      "tr": "Menüdekini yeniden denemek istiyorum, gözlemlerim eksik kaldı.",
+      "en": "I'd like to try the menu one again; my observations were incomplete."
+     },
+     {
+      "tr": "Sakin bir gün. Menüden bir tatlı iyi gelir.",
+      "en": "A calm day. A dessert from the menu would be nice."
+     },
+     {
+      "tr": "Şunu alayım lütfen, menüdeki.",
+      "en": "That one, please, from the menu."
+     }
+    ],
+    "exact": [
+     {
+      "tr": "Not defterime şöyle yazdım, aynısını rica ediyorum:",
+      "en": "I wrote it in my notebook like this; may I have exactly that?"
+     },
+     {
+      "tr": "Dikkatle tarif edeyim:",
+      "en": "Let me describe it carefully:"
+     },
+     {
+      "tr": "Bir örnek gibi, birebir olmalı:",
+      "en": "Like a specimen, it should match exactly:"
+     },
+     {
+      "tr": "Şu bileşenlerle, lütfen:",
+      "en": "With these components, please:"
+     }
+    ],
+    "creative": [
+     {
+      "tr": "Yeni bir tür keşfetmek isterim. Tek koşul:",
+      "en": "I'd like to discover a new species. One condition:"
+     },
+     {
+      "tr": "Deneysel olabilir. Yalnız:",
+      "en": "It can be experimental. Only:"
+     },
+     {
+      "tr": "Bana bir sürpriz yetiştir. Şuna dikkat:",
+      "en": "Grow me a surprise. Mind this:"
+     },
+     {
+      "tr": "Seçimi sana bırakıyorum, ama:",
+      "en": "I'll leave it to you, but:"
+     }
+    ]
+   },
+   "result": {
+    "perfect": [
+     {
+      "tr": "Mükemmel. Bunu defterime çizeceğim.",
+      "en": "Perfect. I'll sketch this in my notebook."
+     },
+     {
+      "tr": "Her şey yerli yerinde. Teşekkürler.",
+      "en": "Everything in its place. Thank you."
+     },
+     {
+      "tr": "Nadir bir örnek. Çok güzel.",
+      "en": "A rare specimen. Beautiful."
+     }
+    ],
+    "good": [
+     {
+      "tr": "Güzel olmuş. Ufak bir sapma var, sorun değil.",
+      "en": "It's nice. A small deviation, that's fine."
+     },
+     {
+      "tr": "Teşekkür ederim, beğendim.",
+      "en": "Thank you, I like it."
+     },
+     {
+      "tr": "İyi. Not aldım.",
+      "en": "Good. Noted."
+     }
+    ],
+    "ok": [
+     {
+      "tr": "Hmm, beklediğimden farklı.",
+      "en": "Hmm, different from what I expected."
+     },
+     {
+      "tr": "Kabul edilebilir bir sonuç.",
+      "en": "An acceptable result."
+     },
+     {
+      "tr": "Bir sonraki denemede daha iyi olur, eminim.",
+      "en": "The next trial will be better, I'm sure."
+     }
+    ],
+    "spoiled": [
+     {
+      "tr": "Sanırım bir etiket karışmış.",
+      "en": "I think a label got mixed up."
+     },
+     {
+      "tr": "Bu benim istediğim tür değil.",
+      "en": "This isn't the species I asked for."
+     },
+     {
+      "tr": "Sorun değil, deneyler bazen başarısız olur.",
+      "en": "It's fine, experiments sometimes fail."
+     }
+    ]
+   },
+   "scenes": {
+    "info": {
+     "tr": "Tramvayın penceresindeki saksılara baktım. Fesleğen biraz susuz kalmış. Haftada iki kez sulamayı dene.",
+     "en": "I looked at the pots in your tram window. The basil's a little thirsty. Try watering it twice a week."
+    },
+    "taste": {
+     "tr": "Matchayı çok severim; çay yaprağının sakin bir tadı var. Çikolata ise bana fazla yoğun geliyor, kalbim hızlanıyor.",
+     "en": "I love matcha; tea leaves have such a calm taste. Chocolate feels too intense for me; my heart races."
+    },
+    "gift": {
+     "tr": "Bunu herbaryumumdan ayırdım: kurutulmuş bir sardunya. Çerçeveletirsen pencerene yakışır.",
+     "en": "I set this aside from my herbarium: a pressed geranium. Framed, it would suit your window."
+    },
+    "story": {
+     "tr": "Tezimi bırakmayı düşünüyordum. Sonra bir gün burada beklerken saksıdaki küçük bir filizi fark ettim. Kimse sulamasa da büyüyordu. Ertesi gün laboratuvara döndüm.",
+     "en": "I was thinking of quitting my thesis. Then one day, waiting here, I noticed a tiny sprout in a pot. It was growing even though no one watered it. The next day I went back to the lab."
+    },
+    "recipe": {
+     "tr": "Seradaki deneyimden bir tarif çıktı; adını Sera Cupcake'i koydum. Menünde ona da yer açtım, umarım sakıncası yoktur.",
+     "en": "A recipe came out of my greenhouse experiment; I named it Greenhouse Cupcake. I made room for it on your menu; I hope you don't mind."
+    }
+   },
+   "info": [
+    {
+     "tr": "Her gün aynı saatte aynı ağacın fotoğrafını çekiyor; bir yıl sürecek.",
+     "en": "Photographs the same tree at the same hour every day; it will take a year."
+    },
+    {
+     "tr": "Not defterinde 412 bitki türü kayıtlı.",
+     "en": "Her notebook lists 412 plant species."
+    },
+    {
+     "tr": "Tatlı yerken bile büyüteçle bakmayı sever.",
+     "en": "Likes to look through a hand lens even while eating dessert."
+    }
+   ],
+   "giftName": {
+    "tr": "Kurutulmuş sardunya",
+    "en": "Pressed geranium"
+   },
+   "giftDescription": {
+    "tr": "Defne'nin herbaryumundan bir yaprak. Etiketinde tarih ve yer yazıyor.",
+    "en": "A leaf from Defne's herbarium. Its label notes the date and place."
+   }
+  },
+  "kerem": {
+   "intro": {
+    "tr": "Kerem. Saat tamircisiyim, dükkânım üç sokak ötede. Dakikliği severim; tatlılarınızda da var mı, göreceğiz.",
+    "en": "Kerem. Clock repairer; my shop's three streets over. I value punctuality; we'll see if your desserts have it."
+   },
+   "order": {
+    "menu": [
+     {
+      "tr": "Menüden. Her zamanki gibi, zamanında.",
+      "en": "From the menu. As usual, on time."
+     },
+     {
+      "tr": "Menüdeki şu. Kararım kesin.",
+      "en": "That one on the menu. My mind's made up."
+     },
+     {
+      "tr": "Menüden bir tane. Beklerim, ama makul bir süre.",
+      "en": "One from the menu. I'll wait, within reason."
+     },
+     {
+      "tr": "Şaşmaz bir tercih: menüdeki.",
+      "en": "A reliable choice: the menu one."
+     }
+    ],
+    "exact": [
+     {
+      "tr": "Parçaları sırayla söyleyeyim:",
+      "en": "I'll list the parts in order:"
+     },
+     {
+      "tr": "Bir saat mekanizması gibi, eksiksiz:",
+      "en": "Like a clock movement, complete:"
+     },
+     {
+      "tr": "Ölçülü olsun. Tam şu:",
+      "en": "Measured, please. Exactly this:"
+     },
+     {
+      "tr": "Şartnamem şu:",
+      "en": "Here's my specification:"
+     }
+    ],
+    "creative": [
+     {
+      "tr": "Tasarım sizde. Tek sınır:",
+      "en": "The design is yours. One limit:"
+     },
+     {
+      "tr": "Yeni bir mekanizma deneyin. Ancak:",
+      "en": "Try a new mechanism. However:"
+     },
+     {
+      "tr": "Sürpriz kabul. Bir koşulla:",
+      "en": "A surprise is acceptable. On one condition:"
+     },
+     {
+      "tr": "Serbestsiniz, şu hariç:",
+      "en": "You're free, except:"
+     }
+    ]
+   },
+   "result": {
+    "perfect": [
+     {
+      "tr": "Tam vaktinde ve kusursuz. Saygılar.",
+      "en": "Right on time and flawless. My respects."
+     },
+     {
+      "tr": "Her dişli yerinde. Teşekkürler.",
+      "en": "Every gear in place. Thank you."
+     },
+     {
+      "tr": "Ustalık işi. Ayarı tam.",
+      "en": "Masterful. Perfectly calibrated."
+     }
+    ],
+    "good": [
+     {
+      "tr": "İyi. Bir saniye geri kalmış, o kadar.",
+      "en": "Good. One second slow, that's all."
+     },
+     {
+      "tr": "Memnunum.",
+      "en": "I'm satisfied."
+     },
+     {
+      "tr": "Sağlam iş; küçük bir ayar lazım.",
+      "en": "Solid work; it needs a small adjustment."
+     }
+    ],
+    "ok": [
+     {
+      "tr": "Çalışıyor, ama aksıyor.",
+      "en": "It works, but it ticks unevenly."
+     },
+     {
+      "tr": "Kabul. Kurulması gerek.",
+      "en": "Acceptable. Needs winding."
+     },
+     {
+      "tr": "Biraz rötarlı bir sonuç.",
+      "en": "A somewhat delayed result."
+     }
+    ],
+    "spoiled": [
+     {
+      "tr": "Bu saat durmuş.",
+      "en": "This clock has stopped."
+     },
+     {
+      "tr": "Parçalar karışmış.",
+      "en": "The parts got mixed up."
+     },
+     {
+      "tr": "Olur. Saatler de bozulur; tamir ederiz.",
+      "en": "It happens. Clocks break too; we repair them."
+     }
+    ]
+   },
+   "scenes": {
+    "info": {
+     "tr": "Tramvayınızdaki duvar saati dört dakika geri. Yarın aletlerimi getiririm, ücretsiz.",
+     "en": "The wall clock in your tram is four minutes slow. I'll bring my tools tomorrow, free of charge."
+    },
+    "taste": {
+     "tr": "Fındık, fıstık… Ceviz kabuğu gibi düzenli bir tat. Şekerleme ise dağınık; tadı her yöne gidiyor.",
+     "en": "Hazelnuts, pistachios… a tidy taste, like a walnut shell. Candy is disorderly; its flavour goes everywhere."
+    },
+    "gift": {
+     "tr": "Sizin için bir cep saati onardım. Eski ama dakik. Tezgâhınızda dursun.",
+     "en": "I restored a pocket watch for you. Old, but punctual. Let it sit on your counter."
+    },
+    "story": {
+     "tr": "Babam bana ilk saati açtığında 'Her şey bir sırayla döner' demişti. Sonra dükkânı bana bıraktı. Burada da her şey sırayla dönüyor: müşteri, sipariş, tatlı. Babam burayı severdi.",
+     "en": "When my father opened my first clock, he said, 'Everything turns in its order.' Later he left me the shop. Here too, everything turns in order: customer, order, dessert. My father would have liked this place."
+    },
+    "recipe": {
+     "tr": "Bir tarif tasarladım, her parçası ölçülü: Saat Kulesi. Menünüze ekledim; dakik bir yeri olsun.",
+     "en": "I designed a recipe, every part measured: Clock Tower. I've added it to your menu; give it a punctual place."
+    }
+   },
+   "info": [
+    {
+     "tr": "Dükkânını her sabah tam sekizde açar.",
+     "en": "Opens his shop at eight sharp every morning."
+    },
+    {
+     "tr": "Dükkânında 300'den fazla saat aynı anda tıklıyor.",
+     "en": "Over 300 clocks tick at once in his shop."
+    },
+    {
+     "tr": "Kol saati takmaz; 'saatler bana söyler' der.",
+     "en": "Doesn't wear a wristwatch; 'the clocks tell me', he says."
+    }
+   ],
+   "giftName": {
+    "tr": "Onarılmış cep saati",
+    "en": "Restored pocket watch"
+   },
+   "giftDescription": {
+    "tr": "Kerem'in sizin için onardığı eski bir cep saati. Hiç geri kalmıyor.",
+    "en": "An old pocket watch Kerem restored for you. It never runs slow."
+   }
+  }
+ }
+}

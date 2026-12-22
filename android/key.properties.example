@@ -1,0 +1,5 @@
+# Copy to android/key.properties (never commit it) and fill in your own values.
+storePassword=YOUR_STORE_PASSWORD
+keyPassword=YOUR_KEY_PASSWORD
+keyAlias=upload
+storeFile=C:/Users/YOU/tatli-duragi-upload.jks

@@ -1,0 +1,609 @@
+{
+  "@@locale": "tr",
+  "appTitle": "Tatlı Durağı",
+  "fridgeDesserts": "Tatlılar",
+  "fridgeBoxing": "Kutulama",
+  "fridgeShowBoxing": "Kutulama rafı",
+  "fridgeShowDesserts": "Tatlı tabanları",
+  "dessertEclair": "Ekler",
+  "dessertCupcake": "Cupcake",
+  "cupboardDoughCream": "Hamur ve krema",
+  "cupboardDecor": "Süsler",
+  "cupboardStrokes": "Serpme ve soslar",
+  "headingDough": "Hamur",
+  "headingCream": "Krema",
+  "undo": "Geri al",
+  "redo": "Yinele",
+  "trash": "Çöp",
+  "toFridge": "Buzdolabına koy",
+  "openFridge": "Buzdolabını aç ya da kapat",
+  "openCupboard": "Dolabı aç ya da kapat",
+  "hintEmptyGrill": "Buzdolabından bir taban sürükle",
+  "hintTapDessert": "Hamura ya da kremaya dokun, süs sürükle",
+  "hintNoDessertShelf": "Önce ızgaraya bir taban koy",
+  "rackEmpty": "Raf boş",
+  "noticeOutsideMask": "Süs tatlının üstüne bırakılmalı",
+  "noticeDecorRemoved": "Süs kaldırıldı",
+  "noticeDecorLimit": "Bu süsten en fazla 12 tane konabilir",
+  "noticeStrokeTooShort": "Biraz daha uzun gezdir",
+  "noticeGrillBusy": "Izgara dolu",
+  "noticeNoDessert": "Önce ızgaraya bir taban koy",
+  "noticeRackFull": "Raf dolu",
+  "noticeNotAllowed": "Bu malzeme bu tatlıya uymuyor",
+  "ingredientName": "{id, select, eclair_dough_vanilla{Vanilyalı hamur} eclair_glaze_dark{Bitter sır} eclair_glaze_white{Beyaz sır} eclair_powdered_sugar{Pudra şekeri} eclair_cream_blueberry{Yaban mersinli krema} eclair_cream_pistachio{Fıstıklı krema} cupcake_dough_vanilla{Vanilyalı kek} cupcake_dough_chocolate{Çikolatalı kek} cupcake_dough_matcha{Matcha kek} cupcake_cream_vanilla{Vanilyalı krema} cupcake_cream_strawberry{Çilekli krema} cupcake_cream_chocolate{Çikolatalı krema} decor_cherry{Kiraz} decor_orange{Portakal dilimi} decor_banana{Muz dilimi} decor_blueberry{Yaban mersini} decor_hazelnut{Fındık} decor_gummy{Jelibon} decor_strawberry{Çilek} decor_mint{Nane yaprağı} sprinkle_rainbow{Gökkuşağı serpme} sprinkle_chocolate{Çikolata serpme} syrup_chocolate{Çikolata sosu} syrup_caramel{Karamel sos} syrup_strawberry{Çilek sosu} syrup_lemon{Limon sosu} syrup_orange{Portakal sosu} syrup_coconut{Hindistan cevizi sosu} other{?}}",
+  "@ingredientName": {
+    "description": "Name of an ingredient by its id in ingredients.json",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "customerName": "{id, select, nehir{Nehir} tuna{Tuna} safiye{Safiye Hanım} aras{Aras} defne{Defne} kerem{Kerem} other{?}}",
+  "@customerName": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeName": "{id, select, classic_eclair{Klasik Ekler} classic_cupcake{Klasik Cupcake} special_nehir{Müze Durağı} special_tuna{Gece Vardiyası} special_safiye{Terzi Düğmesi} special_aras{Portakal Ezgisi} special_defne{Sera Cupcake'i} special_kerem{Saat Kulesi} other{?}}",
+  "@recipeName": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "boxColorName": "{id, select, pink{Pembe} blue{Mavi} white{Beyaz} yellow{Sarı} green{Yeşil} teal{Turkuaz} lavender{Lavanta} other{?}}",
+  "@boxColorName": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "familyName": "{id, select, Berry{orman meyveli} Candy{şekerleme} Caramel{karamelli} Chocolate{çikolatalı} Citrus{narenciyeli} Coconut{hindistan cevizli} Fruit{meyveli} Matcha{matchalı} Mint{naneli} Nut{fındık/fıstık} Vanilla{vanilyalı} other{?}}",
+  "@familyName": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "dayLabel": "Gün {day}",
+  "@dayLabel": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "levelLabel": "Svy {level}",
+  "@levelLabel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "menuButton": "Menü",
+  "goKitchen": "Mutfağa git",
+  "goCounter": "Tezgâha dön",
+  "registerStart": "Başla",
+  "registerNext": "Sıradaki müşteri",
+  "registerPay": "Ödeme",
+  "registerEndDay": "Günü bitir",
+  "registerBusy": "Sipariş hazırlanıyor",
+  "cardReader": "Kart cihazı",
+  "cardTapHint": "Kart cihazına dokun",
+  "orderGreeting": "Merhaba! Şunu alabilir miyim?",
+  "orderReply": "Hemen hazırlıyorum!",
+  "orderWaiting": "Bekliyorum…",
+  "orderTypeMenu": "Menüden",
+  "orderTypeExact": "Benim tarifim",
+  "orderTypeCreative": "Sürpriz yap",
+  "orderBox": "Kutu: {color}",
+  "@orderBox": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "orderBoxAny": "Kutu: Farketmez",
+  "orderWanted": "{family} olsun",
+  "@orderWanted": {
+    "placeholders": {
+      "family": {
+        "type": "String"
+      }
+    }
+  },
+  "orderBanned": "{family} olmasın",
+  "@orderBanned": {
+    "placeholders": {
+      "family": {
+        "type": "String"
+      }
+    }
+  },
+  "quantity": "×{n}",
+  "@quantity": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "payCard": "Kartla ödeyeceğim.",
+  "payCash": "Buyrun, {amount}.",
+  "@payCash": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "resultPerfect": "Kusursuz! Tam istediğim gibi.",
+  "resultGood": "Çok güzel olmuş, teşekkürler.",
+  "resultOk": "Fena değil.",
+  "resultSpoiled": "Bu istediğim değildi…",
+  "resultTitlePerfect": "Kusursuz",
+  "resultTitleGood": "İyi",
+  "resultTitleOk": "İdare eder",
+  "resultTitleSpoiled": "Bozuk",
+  "farewell": "Hoşça kal!",
+  "earnPrice": "Satış",
+  "earnQuality": "Kalite bonusu",
+  "earnTip": "Bahşiş",
+  "earnExact": "İstek bonusu",
+  "earnLost": "Fazla verilen para üstü",
+  "earnTotal": "Toplam",
+  "earnXp": "+{xp} XP",
+  "@earnXp": {
+    "placeholders": {
+      "xp": {
+        "type": "int"
+      }
+    }
+  },
+  "earnFriendship": "Dostluk {delta}",
+  "@earnFriendship": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "earnStreak": "Seri: {n}",
+  "@earnStreak": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "tipLostWrongChange": "Para üstü yanlış olduğu için bahşiş yok",
+  "cashTitle": "Para üstü",
+  "cashPaid": "Müşterinin verdiği",
+  "cashDue": "Sipariş tutarı",
+  "cashChangeNeeded": "Verilecek para üstü",
+  "cashTray": "Şu anki para üstü",
+  "cashReset": "Sıfırla",
+  "cashConfirm": "Onayla",
+  "cashShortWarning": "Bir dakika, para üstü eksik! ({amount})",
+  "@cashShortWarning": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cashHardHint": "Tutarı kendin hesapla",
+  "boxesTab": "Kutular",
+  "boxSize": "Boy",
+  "boxPickHint": "Dolaptan bir kutu seç",
+  "boxDropHint": "Raftaki tatlıları kutuya sürükle",
+  "boxClose": "Kapağı kapat",
+  "boxClosed": "Kutu hazır! Tezgâhta ödemeyi al.",
+  "noticeBoxNoRoom": "Kutuda yer yok, tatlı rafa döndü",
+  "noticeBoxMissing": "Kutuda eksik tatlı var. Yine de kapatmak için tekrar bas.",
+  "noticeNoBox": "Önce bir kutu seç",
+  "noticeNoOrder": "Şu an bekleyen sipariş yok",
+  "settingsTitle": "Menü",
+  "settingsContinue": "Devam",
+  "settingsChange": "Para üstü",
+  "changeAuto": "Saymak istemiyorum",
+  "changeEasy": "Kolay",
+  "changeNormal": "Normal",
+  "changeHard": "Zor",
+  "changeAutoInfo": "Para üstü otomatik verilir",
+  "changeEasyInfo": "Tutar yazılır, para üstü tam sayı",
+  "changeNormalInfo": "Tutar yazılmaz, 0,50'nin katı",
+  "changeHardInfo": "Tutar yazılmaz, 0,05'in katı",
+  "patience": "Sabır",
+  "orderSlip": "Sipariş fişi",
+  "cashShortWarningPlain": "Bir dakika, para üstü eksik!",
+  "seasonName": "{season, select, s0{İlkbahar} s1{Yaz} s2{Sonbahar} s3{Kış} other{?}}",
+  "@seasonName": {
+    "placeholders": {
+      "season": {
+        "type": "String"
+      }
+    }
+  },
+  "yearLabel": "Yıl {year}",
+  "@yearLabel": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
+  "clockClosed": "Kapalı",
+  "shopClosedForCustomers": "Dükkân kapandı. Günü bitirebilirsin.",
+  "summaryTitle": "{day}. günün özeti",
+  "@summaryTitle": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryCustomers": "Müşteri",
+  "summarySales": "Satış",
+  "summaryTips": "Bahşiş ve bonus",
+  "summaryCost": "Malzeme gideri",
+  "summaryNet": "Net kazanç",
+  "summaryXp": "Kazanılan XP",
+  "summaryStreak": "En uzun seri",
+  "summaryLevelUp": "Seviye {level}! Yeni ürünleri mağazadan satın alabilirsin.",
+  "@summaryLevelUp": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "summarySaved": "İlerleme kaydedildi.",
+  "copyCode": "Kayıt kodunu kopyala",
+  "codeCopied": "Kayıt kodu kopyalandı",
+  "newDay": "Yeni gün",
+  "settingsSaveCode": "Kayıt kodu",
+  "saveCodeInfo": "Kod, son gün sonundaki ilerlemeyi taşır. Başka bir tarayıcıda yapıştırıp devam edebilirsin.",
+  "pasteCodeHint": "Kodu buraya yapıştır",
+  "loadCode": "Yükle",
+  "loadCodeConfirmTitle": "Kayıt yüklensin mi?",
+  "loadCodeConfirmBody": "Gün {day}, {money} para. Şu anki ilerlemenin yerine geçecek.",
+  "@loadCodeConfirmBody": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      },
+      "money": {
+        "type": "String"
+      }
+    }
+  },
+  "codeLoaded": "Kayıt yüklendi",
+  "codeError": "Bu kod okunamadı ({reason}). Mevcut kaydın değişmedi.",
+  "@codeError": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "codeErrorReason": "{reason, select, empty{boş} prefix{başı yanlış} shape{biçim bozuk} encoding{içerik bozuk} checksum{doğrulama tutmadı} content{oyun verisi geçersiz} other{bilinmiyor}}",
+  "@codeErrorReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "newGame": "Yeni oyun",
+  "newGameConfirmTitle": "Yeni oyuna başlansın mı?",
+  "newGameConfirmBody": "Tüm ilerleme silinecek. Önce kayıt kodunu kopyalamak isteyebilirsin.",
+  "cancel": "Vazgeç",
+  "confirm": "Evet",
+  "furnitureName": "{id, select, wall_mint{Nane çizgili duvar} wall_peach{Şeftali duvar} wall_lilac{Leylak desenli duvar} wall_sky{Gök mavisi duvar} tile_cream{Krem karo} tile_checker{Damalı karo} tile_sage{Adaçayı karo} table_white{Beyaz bistro masası} table_red{Kırmızı bistro masası} table_walnut{Ceviz masa} awning_peach{Şeftali tente} awning_mint{Nane tente} awning_night{Gece tentesi} counter_oak{Meşe tezgâh} counter_rose{Gül pembesi tezgâh} counter_marble{Mermer tezgâh} cloth_linen{Keten örtü} cloth_gingham{Kareli örtü} cloth_lace{Dantel örtü} reader_navy{Lacivert kart cihazı} reader_coral{Mercan kart cihazı} till_slate{Arduvaz kasa} till_mint{Nane kasa} till_brass{Pirinç kasa} garland_none{Çelenksiz} garland_flags{Bayrak çelenk} garland_lights{Işık çelenk} stand_slate{Kara tahta} stand_green{Yeşil tahta} stand_white{Beyaz pano} other{?}}",
+  "@furnitureName": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "furnitureCategory": "{id, select, wallpaper{Duvar kâğıdı} kitchen_tile{Mutfak karosu} tables{Masalar} awning{Tente} counter{Tezgâh} cloth{Örtü} card_reader{Kart cihazı} till{Kasa} garland{Çelenk} menu_stand{Menü standı} other{?}}",
+  "@furnitureCategory": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "tagName": "{id, select, Vanilla{Vanilya} Chocolate{Çikolata} Sugar{Şeker} Blueberry{Yaban mersini} Pistachio{Antep fıstığı} Matcha{Matcha} Strawberry{Çilek} Cherry{Kiraz} Orange{Portakal} Banana{Muz} Hazelnut{Fındık} Gummy{Jelibon} Mint{Nane} Caramel{Karamel} Lemon{Limon} Coconut{Hindistan cevizi} Candy{Şekerleme} Berry{Orman meyvesi} Fruit{Meyve} Nut{Kuruyemiş} Citrus{Narenciye} Brown{Kahverengi} White{Beyaz} Purple{Mor} Green{Yeşil} Pink{Pembe} Red{Kırmızı} Yellow{Sarı} Blue{Mavi} other{?}}",
+  "@tagName": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "customerRole": "{id, select, nehir{Tramvay müzesi rehberi} tuna{Gece vardiyasında fırıncı} safiye{Emekli terzi} aras{Sokak müzisyeni} defne{Botanik öğrencisi} kerem{Saat tamircisi} other{?}}",
+  "@customerRole": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "bookButton": "Kitap",
+  "bookTabMenu": "Menü",
+  "bookTabCustomers": "Müşteriler",
+  "bookTabGifts": "Hediyeler",
+  "bookTabInfo": "Bilgi",
+  "filterAll": "Tümü",
+  "bookPrice": "Menü fiyatı",
+  "bookProfit": "Kusursuz siparişte kâr",
+  "bookSpace": "Kutuda kapladığı yer",
+  "bookSpaceValue": "{n} yer",
+  "@bookSpaceValue": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bookEffort": "Emek",
+  "bookIngredients": "Malzemeler",
+  "bookTotalCost": "Toplam maliyet",
+  "rename": "Yeniden adlandır",
+  "delete": "Sil",
+  "deleteRecipeTitle": "Tarif silinsin mi?",
+  "deleteRecipeBody": "\"{name}\" menüden çıkarılacak.",
+  "@deleteRecipeBody": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "lastRecipeNotice": "Menüde en az bir tarif kalmalı.",
+  "unknownCustomer": "???",
+  "friendshipValue": "Dostluk {n}/100",
+  "@friendshipValue": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "likesLabel": "Sever: {what}",
+  "@likesLabel": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "dislikesLabel": "Sevmez: {what}",
+  "@dislikesLabel": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "tasteHidden": "Zevkleri dostluk 40 olunca açılır",
+  "noGifts": "Henüz hediye yok",
+  "infoOrdersTitle": "Siparişler",
+  "infoOrders": "Menüden: menüdeki bir tarifin aynısı. Benim tarifim: müşterinin tarif ettiği tatlı. Sürpriz yap: istenen tatlar olsun, istenmeyenler olmasın. Doğru tatlı, iç malzeme, süs ve kutu gerekir.",
+  "infoTimeTitle": "Zaman",
+  "infoTime": "Dükkân 08:00–20:00 açık. 20:00'den sonra yeni müşteri gelmez; elindeki siparişi bitirip günü kapatırsın. Kitap ve menü açıkken saat ve sabır durur.",
+  "infoMoneyTitle": "Para",
+  "infoMoney": "Fiyat, malzeme maliyetinin iki katıdır. Malzeme gideri gün sonunda toplu ödenir. Bozuk sipariş yalnızca malzeme parasını getirir; eksik süsün parası alınmaz.",
+  "infoTipsTitle": "Bahşiş",
+  "infoTips": "Kusursuz, hızlı ve para üstü doğru siparişte bahşiş alırsın. Arka arkaya kusursuz siparişler bahşişi büyütür.",
+  "infoCustomersTitle": "Müşteriler",
+  "infoCustomers": "İyi hizmet dostluğu artırır, bozuk sipariş azaltır. Her müşterinin sevdiği ve sevmediği tatlar vardır.",
+  "chalkboardLabel": "Menü tahtası: yeni tarif tasarla",
+  "chalkboardText": "Yeni\ntarif",
+  "cargoBikeLabel": "Kargo bisikleti: mağaza sokağına git",
+  "noticeStreetClosed": "Mağaza sokağına yalnızca dükkân kapalıyken gidebilirsin.",
+  "noticeDesignBusy": "Önce elindeki siparişi bitir.",
+  "designTips": "İpuçları",
+  "designTipsBody": "Buzdolabından bir taban sürükle, hamur ve kremayı seç, süsle. Bitince \"Tarifi kaydet\"e bas ve ad ver. Kaydedilen tarifi müşteriler menüden sipariş edebilir. Tasarlamak bedavadır; malzeme yalnızca satışta harcanır.",
+  "exitDesign": "Çık",
+  "saveRecipe": "Tarifi kaydet",
+  "recipeNameTitle": "Tarife ad ver",
+  "recipeDefaultName": "{type} {n}",
+  "@recipeDefaultName": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "recipeSaved": "\"{name}\" menüye eklendi.",
+  "@recipeSaved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "recipeNameEmpty": "Bir ad yaz.",
+  "save": "Kaydet",
+  "streetTitle": "Mağaza sokağı",
+  "shopPastry": "Pastacılık",
+  "shopFurniture": "Mobilya",
+  "catIngredients": "Malzemeler",
+  "catDecor": "Süsler",
+  "catStrokes": "Serpme ve Soslar",
+  "catBoxes": "Kutular",
+  "statusOwned": "Sahip",
+  "statusInUse": "Kullanımda",
+  "statusLevel": "Svy {n}",
+  "@statusLevel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "perUseCost": "Kullanım başı maliyet",
+  "tagFlavor": "Tat",
+  "tagFamily": "Aile",
+  "tagColor": "Renk",
+  "buyFor": "Satın al · {price}",
+  "@buyFor": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "useItem": "Kullan",
+  "boughtItem": "{name} alındı.",
+  "@boughtItem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "buyNoMoney": "Paran yetmiyor.",
+  "buyLocked": "Seviye {n} gerekiyor.",
+  "@buyLocked": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "boxItemName": "{color} kutu",
+  "@boxItemName": {
+    "placeholders": {
+      "color": {
+        "type": "String"
+      }
+    }
+  },
+  "pickAnItem": "Ayrıntı için bir ürüne dokun",
+  "levelUpTitle": "Seviye {n}!",
+  "@levelUpTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "levelUpBody": "Bu ürünleri artık mağazadan satın alabilirsin:",
+  "levelUpNothing": "Bu seviyede yeni ürün yok; dükkânın büyümeye devam ediyor.",
+  "ok": "Tamam",
+  "dessertBase": "Taban",
+  "sceneTitle": "{unlock, select, info{Biraz daha tanışalım} taste{Bir zevk itirafı} gift{Sana bir hediye} story{Özel bir hikâye} recipe{Özel bir tarif} other{?}}",
+  "@sceneTitle": {
+    "placeholders": {
+      "unlock": {
+        "type": "String"
+      }
+    }
+  },
+  "sceneFriendship": "Dostluk {n}",
+  "@sceneFriendship": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sceneGiftReward": "Hediye kitaba eklendi: {name}",
+  "@sceneGiftReward": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sceneRecipeReward": "Menüne yeni tarif eklendi: {name}",
+  "@sceneRecipeReward": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sceneInfoReward": "Kitapta yeni bir bilgi açıldı.",
+  "sceneTasteReward": "Kitapta zevkleri açıldı.",
+  "sceneStoryReward": "Bu hikâyeyi yalnızca dostları duyar.",
+  "infoLocked": "Dostluk {n} olunca açılır",
+  "@infoLocked": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "customerFacts": "Bilgiler",
+  "customerTastes": "Zevkleri",
+  "nextMilestone": "Sonraki: dostluk {n}",
+  "@nextMilestone": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "giftFrom": "{name} verdi",
+  "@giftFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "pickACustomer": "Bir müşteriye dokun",
+  "tutorialTitle": "Öğretici",
+  "tutorialText": "{step, select, welcome{Tatlı Durağı'na hoş geldin! Önce menüne kendi tarifini ekleyelim, sonra ilk müşterine bakalım.} board{Menü tabelasına dokun: yeni tarifler burada tasarlanır.} designBase{Cupcake'i ızgaraya sürükle (ya da üstüne dokun).} designCream{Kremaya dokun; dolap yalnızca kremaları gösterir.} designPick{Dolaptan çilekli kremayı seç.} closeCupboard{Dolabı kapat: kenarındaki tutamağa dokun.} saveRecipe{Tarifi kaydet ve ona bir ad ver.} exitDesign{Çık'a dokunup tezgâha dön.} book{Kitapta menün, müşterilerin, hediyeler ve kurallar durur. Ne zaman istersen aç.} street{Dükkân kapalıyken kargo bisikletiyle alışverişe çıkarsın: malzeme, kutu ve mobilya.} start{Başla'ya bas; ilk müşterin geliyor.} accept{Siparişi dinle ve kabul et. Sabır şimdi başlar ama öğreticide azalmaz.} slip{Fiş hep yukarıda durur: ne istendiğini buradan okursun. Dokunursan büyür.} kitchen{Mutfağa git.} base{Cupcake'i ızgaraya koy.} dough{Fişte çikolatalı hamur yazıyor. Hamura dokun.} doughPick{Çikolatalı hamuru seç.} cream{Şimdi kremaya dokun.} creamPick{Çilekli kremayı seç.} decorTab{Süsler sekmesini aç.} cherry{Kirazı seç ya da tatlının üstüne sürükle.} cherryPlace{Kirazı koymak için kremanın tepesine dokun.} fridge{Tatlı hazır. Buzdolabına koy.} box{Bir kutu seç; bu siparişte renk farketmez.} boxIn{Tatlıyı raftan kutuya koy: dokun ya da sürükle.} lid{Kapağı kapat.} counter{Tezgâha dön.} pay{Kutuyu ver: Ödeme'ye bas.} card{Müşteri kartla ödüyor. Kart okuyucuya dokun.} farewell{Müşteriyle vedalaş.} done{Hazırsın! Bundan sonrası sende. Öğreticiyi menüden yeniden açabilirsin.} other{?}}",
+  "@tutorialText": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
+  "tutorialSkip": "Atla",
+  "tutorialNext": "İleri",
+  "tutorialFinish": "Bitir",
+  "tutorialAskTitle": "Öğreticiyle başlayalım mı?",
+  "tutorialAskBody": "Kısa bir turla tarif tasarlamayı ve ilk siparişi birlikte yapalım. İstersen atlayabilir, sonra menüden açabilirsin.",
+  "tutorialAskYes": "Başlayalım",
+  "tutorialAskNo": "Atla",
+  "menuTutorial": "Öğreticiyi başlat",
+  "tutorialOnlyAtDayStart": "Öğretici, gün başında (Başla'ya basmadan önce) açılabilir.",
+  "settingsLanguage": "Dil",
+  "languageName": "{code, select, tr{Türkçe} en{English} other{?}}",
+  "@languageName": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSound": "Ses",
+  "musicVolume": "Müzik",
+  "sfxVolume": "Efektler",
+  "settingsAccess": "Erişilebilirlik",
+  "reduceMotion": "Hareketi azalt",
+  "reduceMotionInfo": "Kayma ve zıplama animasyonları kapanır.",
+  "untimedMode": "Süresiz mod",
+  "untimedModeInfo": "Sabır azalmaz; geri kalan her şey aynı.",
+  "settingsTutorial": "Öğretici"
+}

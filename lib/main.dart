@@ -3,6 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'app/app.dart';
+import 'app/art.dart';
 import 'app/audio.dart';
 import 'data/content_parser.dart';
 import 'data/save_store.dart';
@@ -26,4 +27,6 @@ Future<void> main() async {
     ],
     child: const TatliDuragiApp(),
   ));
+  // Drawn art arrives in the background; placeholders show until then.
+  ArtCatalog.instance.loadAll(rootBundle);
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../app/art.dart';
 import '../../app/palette.dart';
 import '../../app/stage.dart';
 import '../../domain/content.dart';
@@ -47,7 +48,7 @@ class DecorView extends StatelessWidget {
 }
 
 class _DecorIcon extends CustomPainter {
-  _DecorIcon(this.i);
+  _DecorIcon(this.i) : super(repaint: ArtCatalog.instance.revision);
   final Ingredient i;
   @override
   void paint(Canvas canvas, Size size) => paintDecor(canvas, i, size.center(Offset.zero), size.width * .36, 0);

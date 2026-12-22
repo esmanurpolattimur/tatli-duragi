@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../../app/art.dart';
 import '../../app/palette.dart';
 import '../../domain/content.dart';
 import '../../domain/models.dart';
@@ -102,7 +103,7 @@ Rect boxSlotRect(int size, int start, int span, Size s) {
 }
 
 class _BoxPainter extends CustomPainter {
-  _BoxPainter(this.content, this.color, this.size, this.items, this.lid);
+  _BoxPainter(this.content, this.color, this.size, this.items, this.lid) : super(repaint: ArtCatalog.instance.revision);
   final Content content;
   final String color;
   final int size;

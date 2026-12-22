@@ -1,7 +1,9 @@
 import 'dart:math';
+import 'dart:ui' as ui;
 
 import 'package:flutter/rendering.dart';
 
+import '../../app/art.dart';
 import '../../app/palette.dart';
 import '../../domain/content.dart';
 import '../../domain/decorating.dart';
@@ -9,8 +11,9 @@ import '../../domain/dessert_shape.dart';
 import '../../domain/models.dart';
 import '../../domain/tuning.dart';
 
-// Placeholder art (section 15): plain shapes drawn from the same geometry the
-// rules use for hit tests, so what you see is what the mask accepts.
+// Section 15: the drawn layers from assets/art when they are loaded,
+// otherwise placeholder shapes from the same geometry the rules use for hit
+// tests, so what you see is what the mask accepts either way.
 
 Path _rrect(RRectN r, double s) =>
     Path()..addRRect(RRect.fromLTRBR(r.l * s, r.t * s, r.r * s, r.b * s, Radius.circular(r.radius * s)));
@@ -49,7 +52,7 @@ const double decorRadius = .05;
 typedef MovingDecor = ({int index, double x, double y});
 
 class DessertPainter extends CustomPainter {
-  DessertPainter(this.content, this.dessert, {this.preview, this.moving, this.shadow = true});
+  DessertPainter(this.content, this.dessert, {this.preview, this.moving, this.shadow = true}) : super(repaint: ArtCatalog.instance.revision);
 
   final Content content;
   final Dessert dessert;
@@ -78,8 +81,21 @@ void paintDessert(Canvas canvas, double s, Content content, Dessert d, {Stroke? 
     );
   }
 
+  final art = ArtCatalog.instance;
+  final full = Rect.fromLTWH(0, 0, s, s);
+  void layer(ui.Image img) => canvas.drawImageRect(
+        img,
+        Rect.fromLTWH(0, 0, img.width.toDouble(), img.height.toDouble()),
+        full,
+        Paint()..filterQuality = FilterQuality.medium,
+      );
+
   // 1. dough
   final dp = doughPath(d.type, s);
+  final doughArt = art.dessertLayer(dough.id);
+  if (doughArt != null) {
+    layer(doughArt);
+  } else {
   canvas.drawPath(dp, Paint()..color = doughColor);
   if (d.type == DessertType.cupcake) {
     final w = CupcakeShape.wrapper;
@@ -105,9 +121,14 @@ void paintDessert(Canvas canvas, double s, Content content, Dessert d, {Stroke? 
     ..style = PaintingStyle.stroke
     ..strokeWidth = .008 * s
     ..color = darker(doughColor, .35));
+  }
 
   // 2. cream
   final cp = creamPath(d.type, s);
+  final creamArt = art.dessertLayer(cream.id);
+  if (creamArt != null) {
+    layer(creamArt);
+  } else {
   final powdered = cream.id.contains('powdered');
   canvas.drawPath(cp, Paint()..color = powdered ? creamColor.withValues(alpha: .82) : creamColor);
   canvas.save();
@@ -139,6 +160,7 @@ void paintDessert(Canvas canvas, double s, Content content, Dessert d, {Stroke? 
     ..style = PaintingStyle.stroke
     ..strokeWidth = .007 * s
     ..color = darker(creamColor, .3));
+  }
 
   // 3-4. syrups, then sprinkles, clipped to the mask
   final strokes = [...d.strokes, ?preview];
@@ -204,8 +226,23 @@ void _paintSprinkles(Canvas canvas, double s, Ingredient i, Stroke st) {
   }
 }
 
-/// Placeholder topping: a simple shape in the ingredient's colours.
+/// A topping: its drawing when loaded, else a simple shape in its colours.
 void paintDecor(Canvas canvas, Ingredient i, Offset c, double r, double rotation) {
+  final img = ArtCatalog.instance.decor(i.id);
+  if (img != null) {
+    canvas.save();
+    canvas.translate(c.dx, c.dy);
+    canvas.rotate(rotation);
+    // the 256 px tile spans 3.3 radii, so the fruit body matches the placeholder
+    canvas.drawImageRect(
+      img,
+      Rect.fromLTWH(0, 0, img.width.toDouble(), img.height.toDouble()),
+      Rect.fromCenter(center: Offset.zero, width: r * 3.3, height: r * 3.3),
+      Paint()..filterQuality = FilterQuality.medium,
+    );
+    canvas.restore();
+    return;
+  }
   final base = ingredientColor(i);
   final cols = [for (final t in i.color) tagColors[t] ?? base];
   final edge = Paint()

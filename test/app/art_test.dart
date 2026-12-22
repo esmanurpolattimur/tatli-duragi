@@ -1,5 +1,4 @@
 import 'dart:io';
-import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:flutter/services.dart';
@@ -31,6 +30,14 @@ void main() {
           expect(pngSize('assets/art/decor/${i.id}.png'), (256, 256), reason: i.id);
         default:
           break; // sprinkles and syrups are drawn by code (section 15)
+      }
+    }
+  });
+
+  test('every customer has a 900x1100 picture for each mood', () {
+    for (final id in content.customers.keys) {
+      for (final mood in ['neutral', 'happy', 'sad']) {
+        expect(pngSize('assets/art/customer/${id}_$mood.png'), (900, 1100), reason: '$id $mood');
       }
     }
   });
@@ -76,6 +83,7 @@ void main() {
       await art.loadAll(rootBundle);
       expect(art.dessertLayer('cupcake_dough_chocolate'), isNotNull);
       expect(art.decor('decor_cherry'), isNotNull);
+      expect(art.customer('nehir', 'happy'), isNotNull);
       final rec = ui.PictureRecorder();
       paintDessert(ui.Canvas(rec), 360, content, content.recipes.first.dessert.copyWith(decors: const [PlacedDecor(id: 'decor_cherry', x: .5, y: .3)]));
       rec.endRecording();

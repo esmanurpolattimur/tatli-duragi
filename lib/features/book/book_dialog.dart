@@ -347,7 +347,7 @@ class _CustomersPageState extends ConsumerState<_CustomersPage> {
                 () {
                   final met = shop.metCustomers.contains(c.id);
                   final f = shop.friendship[c.id] ?? 0;
-                  final figure = CustomerFigure(tint: hexColor(c.tint), size: 70);
+                  final figure = CustomerFigure(tint: hexColor(c.tint), id: c.id, size: 70);
                   return Material(
                     color: Colors.white,
                     borderRadius: BorderRadius.circular(14),
@@ -419,7 +419,7 @@ class _CustomerDetail extends ConsumerWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(children: [
-            CustomerFigure(tint: hexColor(c.tint), mood: Mood.happy, size: 96),
+            CustomerFigure(tint: hexColor(c.tint), id: id, mood: Mood.happy, size: 96),
             const SizedBox(width: 14),
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [

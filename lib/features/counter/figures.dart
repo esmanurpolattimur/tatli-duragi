@@ -10,17 +10,25 @@ import '../kitchen/dessert_painter.dart';
 
 enum Mood { neutral, happy, sad }
 
-/// Placeholder customer: rounded body and head in the customer's tint,
-/// navy outline, a face that shows the mood.
+/// A customer: their drawing for the mood when it is loaded (section 15),
+/// otherwise a rounded body and head in their tint with a face for the mood.
 class CustomerFigure extends StatelessWidget {
-  const CustomerFigure({super.key, required this.tint, this.mood = Mood.neutral, this.size = 300});
+  const CustomerFigure({super.key, required this.tint, this.id, this.mood = Mood.neutral, this.size = 300});
   final Color tint;
+  final String? id;
   final Mood mood;
   final double size;
 
   @override
-  Widget build(BuildContext context) =>
-      CustomPaint(size: Size(size, size * 1.2), painter: _CustomerPainter(tint, mood));
+  Widget build(BuildContext context) => ValueListenableBuilder<int>(
+        valueListenable: ArtCatalog.instance.revision,
+        builder: (context, _, _) {
+          final img = id == null ? null : ArtCatalog.instance.customer(id!, mood.name);
+          return img == null
+              ? CustomPaint(size: Size(size, size * 1.2), painter: _CustomerPainter(tint, mood))
+              : RawImage(image: img, width: size, height: size * 1.2, fit: BoxFit.fill, filterQuality: FilterQuality.medium);
+        },
+      );
 }
 
 class _CustomerPainter extends CustomPainter {

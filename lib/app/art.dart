@@ -20,6 +20,9 @@ class ArtCatalog {
 
   ui.Image? dessertLayer(String ingredientId) => _images['dessert/$ingredientId'];
   ui.Image? decor(String ingredientId) => _images['decor/$ingredientId'];
+
+  /// `customer/<id>_<mood>.png`: 900x1100, framed like the placeholder.
+  ui.Image? customer(String id, String mood) => _images['customer/${id}_$mood'];
   int get count => _images.length;
 
   /// Loads every image under assets/art in the background; never throws.

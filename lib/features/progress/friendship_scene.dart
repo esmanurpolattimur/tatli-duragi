@@ -43,7 +43,7 @@ class FriendshipScenePanel extends ConsumerWidget {
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          CustomerFigure(tint: hexColor(c.tint), mood: Mood.happy, size: 170),
+          CustomerFigure(tint: hexColor(c.tint), id: c.id, mood: Mood.happy, size: 170),
           const SizedBox(width: 18),
           Expanded(
             child: Column(

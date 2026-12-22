@@ -144,7 +144,7 @@ class CounterScreen extends ConsumerWidget {
               builder: (context, v, child) => Transform.translate(offset: Offset(v * 400, 0), child: Opacity(opacity: 1 + v, child: child)),
               child: Semantics(
                 label: l.customerName(customer.id),
-                child: CustomerFigure(tint: hexColor(customer.tint), mood: mood, size: 300),
+                child: CustomerFigure(tint: hexColor(customer.tint), id: customer.id, mood: mood, size: 300),
               ),
             ),
           ),

@@ -1,0 +1,44 @@
+{
+  "categories": ["wallpaper", "kitchen_tile", "tables", "awning", "counter", "cloth", "card_reader", "till", "garland", "menu_stand"],
+  "furniture": [
+    {"id":"wall_mint","category":"wallpaper","price":0,"level":1,"colors":["#A8D5BA","#8CC3A3"]},
+    {"id":"wall_peach","category":"wallpaper","price":15000,"level":1,"colors":["#FFC8A8","#F2A882"]},
+    {"id":"wall_lilac","category":"wallpaper","price":15000,"level":3,"colors":["#C9B6E4","#A993CF"]},
+    {"id":"wall_sky","category":"wallpaper","price":15000,"level":5,"colors":["#9CC7E6","#7AAFD6"]},
+
+    {"id":"tile_cream","category":"kitchen_tile","price":0,"level":1,"colors":["#FFF3E0","#FCE3CF"]},
+    {"id":"tile_checker","category":"kitchen_tile","price":20000,"level":2,"colors":["#FFFFFF","#E9B7B7"]},
+    {"id":"tile_sage","category":"kitchen_tile","price":24000,"level":4,"colors":["#DDEBD5","#BFD8B3"]},
+
+    {"id":"table_white","category":"tables","price":0,"level":1,"colors":["#F4F1EA","#C9C2B5"]},
+    {"id":"table_red","category":"tables","price":18000,"level":2,"colors":["#D9534F","#A63A37"]},
+    {"id":"table_walnut","category":"tables","price":22000,"level":4,"colors":["#B07A4F","#8A5A36"]},
+
+    {"id":"awning_peach","category":"awning","price":0,"level":1,"colors":["#FFB994","#FFF6E5"]},
+    {"id":"awning_mint","category":"awning","price":16000,"level":1,"colors":["#7FC8A9","#FFFFFF"]},
+    {"id":"awning_night","category":"awning","price":20000,"level":3,"colors":["#2E3250","#F6D36B"]},
+
+    {"id":"counter_oak","category":"counter","price":0,"level":1,"colors":["#D9A77A","#C98F60"]},
+    {"id":"counter_rose","category":"counter","price":25000,"level":2,"colors":["#F4B6C2","#E596A8"]},
+    {"id":"counter_marble","category":"counter","price":40000,"level":6,"colors":["#ECE8E3","#CFC8C0"]},
+
+    {"id":"cloth_linen","category":"cloth","price":0,"level":1,"colors":["#F2D2B0","#E0BC97"]},
+    {"id":"cloth_gingham","category":"cloth","price":15000,"level":2,"colors":["#F7F7F7","#E06A6A"]},
+    {"id":"cloth_lace","category":"cloth","price":22000,"level":5,"colors":["#FFFDF8","#E8DCC8"]},
+
+    {"id":"reader_navy","category":"card_reader","price":0,"level":1,"colors":["#3B4260","#2E3250"]},
+    {"id":"reader_coral","category":"card_reader","price":15000,"level":3,"colors":["#E07A6A","#B85A4C"]},
+
+    {"id":"till_slate","category":"till","price":0,"level":1,"colors":["#5B6B8C","#46536F"]},
+    {"id":"till_mint","category":"till","price":18000,"level":2,"colors":["#7FBFA0","#5E9C80"]},
+    {"id":"till_brass","category":"till","price":30000,"level":4,"colors":["#C9A45C","#9C7A3A"]},
+
+    {"id":"garland_none","category":"garland","price":0,"level":1,"colors":[]},
+    {"id":"garland_flags","category":"garland","price":15000,"level":1,"colors":["#F29B38","#4F9CE0"]},
+    {"id":"garland_lights","category":"garland","price":26000,"level":5,"colors":["#FFE08A","#FFC94D"],"shape":"bulbs"},
+
+    {"id":"stand_slate","category":"menu_stand","price":0,"level":1,"colors":["#2F3A33","#8A6A50"]},
+    {"id":"stand_green","category":"menu_stand","price":15000,"level":2,"colors":["#2F5D4A","#C9A45C"]},
+    {"id":"stand_white","category":"menu_stand","price":20000,"level":4,"colors":["#F4F1EA","#7A4A2E"]}
+  ]
+}

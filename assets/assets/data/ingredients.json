@@ -1,0 +1,558 @@
+{
+  "startMoney": 9000,
+  "ingredients": [
+    {
+      "id": "eclair_dough_vanilla",
+      "dessert": "eclair",
+      "slot": "dough",
+      "cost": 200,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Vanilla"
+      ],
+      "family": [
+        "Vanilla"
+      ],
+      "color": [
+        "Orange",
+        "Brown"
+      ],
+      "src": "G"
+    },
+    {
+      "id": "eclair_glaze_dark",
+      "dessert": "eclair",
+      "slot": "cream",
+      "cost": 200,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Chocolate"
+      ],
+      "family": [
+        "Chocolate"
+      ],
+      "color": [
+        "Brown"
+      ],
+      "src": "G"
+    },
+    {
+      "id": "eclair_glaze_white",
+      "dessert": "eclair",
+      "slot": "cream",
+      "cost": 200,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Vanilla"
+      ],
+      "family": [
+        "Vanilla"
+      ],
+      "color": [
+        "White"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "eclair_powdered_sugar",
+      "dessert": "eclair",
+      "slot": "cream",
+      "cost": 120,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Sugar"
+      ],
+      "family": [
+        "Candy"
+      ],
+      "color": [
+        "White"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "eclair_cream_blueberry",
+      "dessert": "eclair",
+      "slot": "cream",
+      "cost": 240,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Blueberry"
+      ],
+      "family": [
+        "Berry",
+        "Fruit"
+      ],
+      "color": [
+        "Purple"
+      ],
+      "src": "G"
+    },
+    {
+      "id": "eclair_cream_pistachio",
+      "dessert": "eclair",
+      "slot": "cream",
+      "cost": 260,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Pistachio"
+      ],
+      "family": [
+        "Nut"
+      ],
+      "color": [
+        "Green"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "cupcake_dough_vanilla",
+      "dessert": "cupcake",
+      "slot": "dough",
+      "cost": 150,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Vanilla"
+      ],
+      "family": [
+        "Vanilla"
+      ],
+      "color": [
+        "Orange",
+        "Brown"
+      ],
+      "src": "G"
+    },
+    {
+      "id": "cupcake_dough_chocolate",
+      "dessert": "cupcake",
+      "slot": "dough",
+      "cost": 200,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Chocolate"
+      ],
+      "family": [
+        "Chocolate"
+      ],
+      "color": [
+        "Brown"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "cupcake_dough_matcha",
+      "dessert": "cupcake",
+      "slot": "dough",
+      "cost": 220,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Matcha"
+      ],
+      "family": [
+        "Matcha"
+      ],
+      "color": [
+        "Green"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "cupcake_cream_vanilla",
+      "dessert": "cupcake",
+      "slot": "cream",
+      "cost": 150,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Vanilla"
+      ],
+      "family": [
+        "Vanilla"
+      ],
+      "color": [
+        "White"
+      ],
+      "src": "G"
+    },
+    {
+      "id": "cupcake_cream_strawberry",
+      "dessert": "cupcake",
+      "slot": "cream",
+      "cost": 200,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Strawberry"
+      ],
+      "family": [
+        "Berry",
+        "Fruit"
+      ],
+      "color": [
+        "Pink"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "cupcake_cream_chocolate",
+      "dessert": "cupcake",
+      "slot": "cream",
+      "cost": 200,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Chocolate"
+      ],
+      "family": [
+        "Chocolate"
+      ],
+      "color": [
+        "Brown"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "decor_cherry",
+      "dessert": "any",
+      "slot": "decor",
+      "cost": 50,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Cherry"
+      ],
+      "family": [
+        "Fruit",
+        "Berry"
+      ],
+      "color": [
+        "Red"
+      ],
+      "src": "G"
+    },
+    {
+      "id": "decor_orange",
+      "dessert": "any",
+      "slot": "decor",
+      "cost": 50,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Orange"
+      ],
+      "family": [
+        "Fruit",
+        "Citrus"
+      ],
+      "color": [
+        "Orange"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "decor_banana",
+      "dessert": "any",
+      "slot": "decor",
+      "cost": 40,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Banana"
+      ],
+      "family": [
+        "Fruit"
+      ],
+      "color": [
+        "Yellow"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "decor_blueberry",
+      "dessert": "any",
+      "slot": "decor",
+      "cost": 40,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Blueberry"
+      ],
+      "family": [
+        "Fruit",
+        "Berry"
+      ],
+      "color": [
+        "Blue"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "decor_hazelnut",
+      "dessert": "any",
+      "slot": "decor",
+      "cost": 60,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Hazelnut"
+      ],
+      "family": [
+        "Nut"
+      ],
+      "color": [
+        "Brown"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "decor_gummy",
+      "dessert": "any",
+      "slot": "decor",
+      "cost": 50,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Gummy"
+      ],
+      "family": [
+        "Candy"
+      ],
+      "color": [
+        "Red",
+        "Yellow"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "decor_strawberry",
+      "dessert": "any",
+      "slot": "decor",
+      "cost": 60,
+      "price": 8000,
+      "level": 2,
+      "flavor": [
+        "Strawberry"
+      ],
+      "family": [
+        "Fruit",
+        "Berry"
+      ],
+      "color": [
+        "Red"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "decor_mint",
+      "dessert": "any",
+      "slot": "decor",
+      "cost": 40,
+      "price": 9000,
+      "level": 3,
+      "flavor": [
+        "Mint"
+      ],
+      "family": [
+        "Mint"
+      ],
+      "color": [
+        "Green"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "sprinkle_rainbow",
+      "dessert": "any",
+      "slot": "sprinkle",
+      "cost": 40,
+      "price": 0,
+      "level": 1,
+      "flavor": [],
+      "family": [
+        "Candy"
+      ],
+      "color": [],
+      "src": "G"
+    },
+    {
+      "id": "sprinkle_chocolate",
+      "dessert": "any",
+      "slot": "sprinkle",
+      "cost": 50,
+      "price": 9000,
+      "level": 2,
+      "flavor": [
+        "Chocolate"
+      ],
+      "family": [
+        "Chocolate"
+      ],
+      "color": [
+        "Brown"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "syrup_chocolate",
+      "dessert": "any",
+      "slot": "syrup",
+      "cost": 60,
+      "price": 0,
+      "level": 1,
+      "flavor": [
+        "Chocolate"
+      ],
+      "family": [
+        "Chocolate"
+      ],
+      "color": [
+        "Brown"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "syrup_caramel",
+      "dessert": "any",
+      "slot": "syrup",
+      "cost": 60,
+      "price": 10000,
+      "level": 1,
+      "flavor": [
+        "Caramel"
+      ],
+      "family": [
+        "Caramel"
+      ],
+      "color": [
+        "Orange"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "syrup_strawberry",
+      "dessert": "any",
+      "slot": "syrup",
+      "cost": 70,
+      "price": 12000,
+      "level": 3,
+      "flavor": [
+        "Strawberry"
+      ],
+      "family": [
+        "Berry",
+        "Fruit"
+      ],
+      "color": [
+        "Red"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "syrup_lemon",
+      "dessert": "any",
+      "slot": "syrup",
+      "cost": 70,
+      "price": 12000,
+      "level": 3,
+      "flavor": [
+        "Lemon"
+      ],
+      "family": [
+        "Citrus",
+        "Fruit"
+      ],
+      "color": [
+        "Yellow"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "syrup_orange",
+      "dessert": "any",
+      "slot": "syrup",
+      "cost": 70,
+      "price": 14000,
+      "level": 4,
+      "flavor": [
+        "Orange"
+      ],
+      "family": [
+        "Citrus",
+        "Fruit"
+      ],
+      "color": [
+        "Orange"
+      ],
+      "src": "O"
+    },
+    {
+      "id": "syrup_coconut",
+      "dessert": "any",
+      "slot": "syrup",
+      "cost": 80,
+      "price": 14000,
+      "level": 4,
+      "flavor": [
+        "Coconut"
+      ],
+      "family": [
+        "Coconut"
+      ],
+      "color": [
+        "White"
+      ],
+      "src": "O"
+    }
+  ],
+  "boxes": [
+    {
+      "id": "pink",
+      "price": 0,
+      "level": 1
+    },
+    {
+      "id": "blue",
+      "price": 0,
+      "level": 1
+    },
+    {
+      "id": "white",
+      "price": 18000,
+      "level": 5
+    },
+    {
+      "id": "yellow",
+      "price": 18000,
+      "level": 5
+    },
+    {
+      "id": "green",
+      "price": 20000,
+      "level": 6
+    },
+    {
+      "id": "teal",
+      "price": 22000,
+      "level": 7
+    },
+    {
+      "id": "lavender",
+      "price": 22000,
+      "level": 7
+    }
+  ],
+  "boxSpace": {
+    "eclair": 2,
+    "cupcake": 1
+  }
+}

@@ -1,0 +1,244 @@
+{
+ "customers": [
+  {
+   "id": "nehir",
+   "nameKey": "customer_nehir_name",
+   "roleKey": "customer_nehir_role",
+   "likes": [
+    "Berry"
+   ],
+   "dislikes": [
+    "Mint"
+   ],
+   "tint": "#E8857A",
+   "specialRecipe": {
+    "id": "special_nehir",
+    "nameKey": "recipe_special_nehir",
+    "dessert": {
+     "type": "cupcake",
+     "dough": "cupcake_dough_vanilla",
+     "cream": "cupcake_cream_strawberry",
+     "decors": [
+      {
+       "id": "decor_blueberry",
+       "x": 0.38,
+       "y": 0.36,
+       "r": -0.2
+      },
+      {
+       "id": "decor_blueberry",
+       "x": 0.5,
+       "y": 0.3,
+       "r": 0
+      },
+      {
+       "id": "decor_blueberry",
+       "x": 0.62,
+       "y": 0.36,
+       "r": 0.2
+      }
+     ],
+     "strokes": []
+    }
+   }
+  },
+  {
+   "id": "tuna",
+   "nameKey": "customer_tuna_name",
+   "roleKey": "customer_tuna_role",
+   "likes": [
+    "Chocolate"
+   ],
+   "dislikes": [
+    "Candy"
+   ],
+   "tint": "#6C7FB8",
+   "specialRecipe": {
+    "id": "special_tuna",
+    "nameKey": "recipe_special_tuna",
+    "dessert": {
+     "type": "eclair",
+     "dough": "eclair_dough_vanilla",
+     "cream": "eclair_glaze_dark",
+     "decors": [],
+     "strokes": [
+      {
+       "id": "syrup_chocolate",
+       "p": [
+        [
+         0.18,
+         0.42
+        ],
+        [
+         0.3,
+         0.48
+        ],
+        [
+         0.42,
+         0.42
+        ],
+        [
+         0.54,
+         0.48
+        ],
+        [
+         0.66,
+         0.42
+        ],
+        [
+         0.78,
+         0.48
+        ]
+       ],
+       "seed": 7
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "safiye",
+   "nameKey": "customer_safiye_name",
+   "roleKey": "customer_safiye_role",
+   "likes": [
+    "Vanilla"
+   ],
+   "dislikes": [
+    "Citrus"
+   ],
+   "tint": "#B48AC0",
+   "specialRecipe": {
+    "id": "special_safiye",
+    "nameKey": "recipe_special_safiye",
+    "dessert": {
+     "type": "cupcake",
+     "dough": "cupcake_dough_vanilla",
+     "cream": "cupcake_cream_vanilla",
+     "decors": [
+      {
+       "id": "decor_cherry",
+       "x": 0.5,
+       "y": 0.28,
+       "r": 0
+      }
+     ],
+     "strokes": []
+    }
+   }
+  },
+  {
+   "id": "aras",
+   "nameKey": "customer_aras_name",
+   "roleKey": "customer_aras_role",
+   "likes": [
+    "Citrus"
+   ],
+   "dislikes": [
+    "Nut"
+   ],
+   "tint": "#E7B24C",
+   "specialRecipe": {
+    "id": "special_aras",
+    "nameKey": "recipe_special_aras",
+    "dessert": {
+     "type": "eclair",
+     "dough": "eclair_dough_vanilla",
+     "cream": "eclair_glaze_white",
+     "decors": [
+      {
+       "id": "decor_orange",
+       "x": 0.3,
+       "y": 0.44,
+       "r": -0.3
+      },
+      {
+       "id": "decor_orange",
+       "x": 0.5,
+       "y": 0.42,
+       "r": 0
+      },
+      {
+       "id": "decor_orange",
+       "x": 0.7,
+       "y": 0.44,
+       "r": 0.3
+      }
+     ],
+     "strokes": []
+    }
+   }
+  },
+  {
+   "id": "defne",
+   "nameKey": "customer_defne_name",
+   "roleKey": "customer_defne_role",
+   "likes": [
+    "Matcha"
+   ],
+   "dislikes": [
+    "Chocolate"
+   ],
+   "tint": "#6FAF8E",
+   "specialRecipe": {
+    "id": "special_defne",
+    "nameKey": "recipe_special_defne",
+    "dessert": {
+     "type": "cupcake",
+     "dough": "cupcake_dough_matcha",
+     "cream": "cupcake_cream_vanilla",
+     "decors": [
+      {
+       "id": "decor_banana",
+       "x": 0.42,
+       "y": 0.32,
+       "r": -0.4
+      },
+      {
+       "id": "decor_banana",
+       "x": 0.58,
+       "y": 0.32,
+       "r": 0.4
+      }
+     ],
+     "strokes": []
+    }
+   }
+  },
+  {
+   "id": "kerem",
+   "nameKey": "customer_kerem_name",
+   "roleKey": "customer_kerem_role",
+   "likes": [
+    "Nut"
+   ],
+   "dislikes": [
+    "Candy"
+   ],
+   "tint": "#8C6E5A",
+   "specialRecipe": {
+    "id": "special_kerem",
+    "nameKey": "recipe_special_kerem",
+    "dessert": {
+     "type": "eclair",
+     "dough": "eclair_dough_vanilla",
+     "cream": "eclair_cream_pistachio",
+     "decors": [
+      {
+       "id": "decor_hazelnut",
+       "x": 0.38,
+       "y": 0.44,
+       "r": 0
+      },
+      {
+       "id": "decor_hazelnut",
+       "x": 0.62,
+       "y": 0.44,
+       "r": 0
+      }
+     ],
+     "strokes": []
+    }
+   }
+  }
+ ]
+}

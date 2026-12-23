@@ -1,0 +1,14 @@
+{
+  "recipes": [
+    {
+      "id": "classic_eclair",
+      "nameKey": "recipe_classic_eclair",
+      "dessert": {"type": "eclair", "dough": "eclair_dough_vanilla", "cream": "eclair_glaze_dark", "decors": [], "strokes": []}
+    },
+    {
+      "id": "classic_cupcake",
+      "nameKey": "recipe_classic_cupcake",
+      "dessert": {"type": "cupcake", "dough": "cupcake_dough_vanilla", "cream": "cupcake_cream_vanilla", "decors": [], "strokes": []}
+    }
+  ]
+}
